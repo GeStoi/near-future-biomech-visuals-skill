@@ -1,0 +1,29 @@
+{
+  "name": "near-future-biomech-visuals",
+  "palettes": [
+    {
+      "id": "clinical-industrial-dark",
+      "base": ["#0B0D10", "#171B20", "#2B3037", "#D8DEE5", "#F4F7FA"],
+      "signals": ["#22D3C5", "#4EA1FF", "#E84A4A", "#F2A93B"],
+      "notes": "Dark graphite base with cyan clinical signal and restrained red/amber alerts."
+    },
+    {
+      "id": "lab-interface-light",
+      "base": ["#F6F7F8", "#E4E8EC", "#A8B0B9", "#303740", "#0E1116"],
+      "signals": ["#008F8A", "#276EF1", "#C93636", "#C98319"],
+      "notes": "Light academic figure palette for print, posters, and paper-ready diagrams."
+    },
+    {
+      "id": "soft-exosuit-material",
+      "base": ["#111315", "#252A2E", "#59616A", "#C7CDD3", "#F1F2EF"],
+      "signals": ["#68D8C5", "#7C9BFF", "#D85B5B", "#E0B15A"],
+      "notes": "Composite, textile, and biomedical overlay palette for wearable systems."
+    },
+    {
+      "id": "medical-industrial-status",
+      "base": ["#000000", "#1E1E1E", "#303030", "#C9CFC1", "#F5F3F2"],
+      "signals": ["#087ECC", "#008A8F", "#F5C178", "#D1312A"],
+      "notes": "Derived from local livestream CSS: blue measurement, teal valid state, amber attention, red limit."
+    }
+  ]
+}
